@@ -7,12 +7,13 @@ variable "aws_region" {
 variable "instance_type" {
   description = "EC2 instance type for k3s nodes"
   type        = string
-  default     = "t3.medium"
+  default     = "t3.micro"
 }
 
 variable "key_name" {
   description = "Existing AWS EC2 key pair name"
-  type        = stringdefault     = "gurubaksh"
+  type        = string
+  default     = "gurubaksh"
 }
 
 variable "project_tag" {
