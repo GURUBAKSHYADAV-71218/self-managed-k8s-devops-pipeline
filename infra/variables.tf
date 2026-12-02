@@ -12,7 +12,7 @@ variable "instance_type" {
 
 variable "key_name" {
   description = "Existing AWS EC2 key pair name"
-  type        = string
+  type        = stringdefault     = "gurubaksh"
 }
 
 variable "project_tag" {
